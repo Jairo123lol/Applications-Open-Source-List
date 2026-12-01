@@ -413,6 +413,7 @@ _No applications listed in this subsection._
 | [DeckCraft](https://getartcraft.com/apps/deckcraft) | 🪟 · 🍎 · 🐧 |
 | [WordCraft](https://getartcraft.com/apps/wordcraft) | 🪟 · 🍎 · 🐧 |
 | [GridCraft](https://getartcraft.com/apps/gridcraft) | 🪟 · 🍎 · 🐧 |
+| [Spectra PDF](https://github.com/jasonulbright/Spectra-PDF) | 🪟 · 🐧 |
 | [LibreOffice](https://www.libreoffice.org/) | 🪟 · 🍎 · 🐧 |
 | [ONLYOFFICE](https://www.onlyoffice.com/) | 🪟 · 🍎 · 🐧 |
 | [Collabora Office](https://www.collaboraoffice.org/) | 🪟 · 🍎 · 🐧 · 🌐 |
