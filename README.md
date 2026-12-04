@@ -64,6 +64,10 @@ This repository is a categorized directory of applications covering a wide range
 | [Kleki](https://kleki.com/) | 🌐 |
 | [miniPaint](https://viliusle.github.io/miniPaint/) | 🌐 |
 | [Ruwa](https://accretion.pro/) | 🪟 |
+| [Solstice](https://solstice.tidalboxstudio.com/) | 🪟 |
+| [Pira](https://pira-art.com/) | 🪟 · 🐧 |
+| [InkStudio](https://praisesora.github.io/inkstudio/) | 🪟 |
+| [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
 
 ---
 
@@ -244,6 +248,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Natron](https://natrongithub.github.io/) | 🪟 · 🍎 · 🐧 |
 | [Gaffer](https://www.gafferhq.org/) | 🪟 · 🍎 · 🐧 |
 | [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 |
+| [Infinite](https://infinitedevices.org/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
