@@ -232,7 +232,6 @@ This repository is a categorized directory of applications covering a wide range
 | [TiXL](https://tixl.app/) | 🪟 |
 | [Cables](https://cables.gl/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [Astrofox](https://astrofox.io/) | 🪟 · 🍎 · 🐧 |
-| [Advanced-Effects](https://github.com/Advanced-Effects/Advanced-Effects) | Soon |
 | [Motionity](https://www.motionity.app/) | 🌐 |
 | [Premation](https://www.premation.com/?ref=producthunt) | 🪟 · 🍎 |
 | [Morphable](https://www.morphable.video/) | 🪟 · 🍎 · 🐧 |
@@ -249,6 +248,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Gaffer](https://www.gafferhq.org/) | 🪟 · 🍎 · 🐧 |
 | [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 |
 | [Infinite](https://infinitedevices.org/) | 🪟 · 🍎 · 🐧 |
+| [Aphelion](https://www.aphelion-community.com/) | 🪟 |
 
 ---
 
