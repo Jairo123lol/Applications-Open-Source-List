@@ -207,7 +207,6 @@ This repository is a categorized directory of applications covering a wide range
 | [LiVES](https://sourceforge.net/projects/lives/files/latest/download) | 🍎 · 🐧 |
 | [Drift](https://github.com/CutWire-Studios/Drift) | 🪟 · 🍎 · 🐧 |
 | [Nugget](https://nugget.framer.website/) | 🍎 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 🪟 · 🍎 · 🐧 |
 | [FreeCut](https://www.freecut.net/) | 🌐 |
 | [Diffusion](https://app.diffusion.studio/) | 🪟 · 🍎 · 🌐 |
 | [Sprocket](https://sprocketvideo.org/) | 🪟 · 🍎 · 🐧 |
@@ -283,7 +282,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Dust3D](https://dust3d.org/) | 🪟 · 🍎 · 🐧 |
 | [Serpentine3D](https://chisomobanzi.github.io/Serpentine3D/) | 🪟 · 🍎 · 🐧 |
 | [FreeCAD](https://www.freecad.org/) | 🪟 · 🍎 · 🐧 |
-| [Blennda4d](https://blenda4d.com/) | 🪟 |
+| [Blenda4d](https://blenda4d.com/) | 🪟 |
 
 ---
 
