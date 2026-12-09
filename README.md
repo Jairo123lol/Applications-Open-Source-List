@@ -283,6 +283,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Dust3D](https://dust3d.org/) | 🪟 · 🍎 · 🐧 |
 | [Serpentine3D](https://chisomobanzi.github.io/Serpentine3D/) | 🪟 · 🍎 · 🐧 |
 | [FreeCAD](https://www.freecad.org/) | 🪟 · 🍎 · 🐧 |
+| [Blennda4d](https://blenda4d.com/) | 🪟 |
 
 ---
 
