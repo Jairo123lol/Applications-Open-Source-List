@@ -237,7 +237,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Beutl](https://beutl.beditor.net/#features-audio) | 🪟 · 🍎 · 🐧 |
 | [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [Rash](https://ruvnet.github.io/Rash/) | 🌐 |
-| [FormVFX](ormai.studio/formvfx/) | 🪟 · 🍎 · 🐧 |
+| [FormVFX](https://formai.tools/formvfx/) | 🪟 · 🍎 · 🐧 |
 
 ### Composting & Effects
 
