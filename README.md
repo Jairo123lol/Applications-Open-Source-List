@@ -68,6 +68,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Pira](https://pira-art.com/) | 🪟 · 🐧 |
 | [InkStudio](https://praisesora.github.io/inkstudio/) | 🪟 |
 | [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
+| [CapyCanvas](https://capycanvas.art/) | 🪟 · 🍎 · 🐧 · 🌐 |
 
 ---
 
@@ -189,6 +190,8 @@ This repository is a categorized directory of applications covering a wide range
 | [SkelForm](https://skelform.org/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [OSATURA](https://osatura.chiuta.ro/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [FormRig](https://formai.studio/formrig/) | 🪟 · 🍎 · 🐧 |
+| [Bone-2D](https://iamgatz.github.io/Bone-2D/) | 🌐 |
+| [OpenBone](https://openbone.io/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
