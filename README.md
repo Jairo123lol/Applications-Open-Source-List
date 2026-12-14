@@ -80,6 +80,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Inkscape](https://inkscape.app/) | 🪟 · 🍎 · 🐧 |
 | [sK1](https://github.com/sk1-project/sk1-wx) | 🪟 · 🍎 · 🐧 |
 | [TraceDraw](https://tracedraw.github.io/tracedraw/) | 🌐 |
+| [FormPath](https://formai.studio/formpath/) | 🪟 · 🍎 · 🐧 |
 
 ### Live Trace
 
@@ -127,6 +128,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Pikado](https://pikado.koneb.me/) | 🌐 |
 | [PhotoSplise](https://photosplice.com/) | 🪟 · 🍎 · 🐧 |
 | [PeerBrush](https://peerbrush.com/) | 🪟 · 🍎 · 🐧 |
+| [FormVis](https://formai.studio/formvis/) | 🪟 · 🍎 · 🐧 |
 
 ### RAW
 
@@ -142,6 +144,7 @@ This repository is a categorized directory of applications covering a wide range
 | [LightTable](https://lighttable.app/) | 🪟 · 🍎 · 🐧 |
 | [RapidRAW](https://www.getrapidraw.com/) | 🪟 · 🍎 · 🐧 |
 | [LightFrames](https://www.lightframes.si/) | 🌐 |
+| [FormLit](https://formai.studio/formlit/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
@@ -185,6 +188,7 @@ This repository is a categorized directory of applications covering a wide range
 | [FBones](https://github.com/Malasuerte94/FBones) | 🪟 · 🍎 · 🐧 |
 | [SkelForm](https://skelform.org/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [OSATURA](https://osatura.chiuta.ro/) | 🪟 · 🍎 · 🐧 · 🌐 |
+| [FormRig](https://formai.studio/formrig/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
@@ -213,6 +217,7 @@ This repository is a categorized directory of applications covering a wide range
 | [WeftCut](https://github.com/WeftCut/WeftCut) | 🪟 · 🍎 · 🐧 |
 | [VirtualDub](https://www.virtualdub.org/) | 🪟 |
 | [ConCat](https://concatenate.pages.dev/) | 🪟 · 🍎 · 🐧 |
+| [FormCut](https://formai.studio/formcut/) | 🪟 · 🍎 · 🐧 |
 
 ### Horonable Mention
 
@@ -260,6 +265,7 @@ This repository is a categorized directory of applications covering a wide range
 | [ShutterEncoder](https://www.shutterencoder.com/#downloads) | 🪟 · 🍎 · 🐧 |
 | [duME](https://mediaeditor.org/docs/) | 🪟 · 🍎 · 🐧 |
 | [VCC](https://github.com/pouyaardehkhani/VCC) | 🪟 · 🐧 |
+| [FormEncoder](https://formai.studio/formencoder/) |  |
 
 ---
 
@@ -283,6 +289,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Serpentine3D](https://chisomobanzi.github.io/Serpentine3D/) | 🪟 · 🍎 · 🐧 |
 | [FreeCAD](https://www.freecad.org/) | 🪟 · 🍎 · 🐧 |
 | [Blenda4d](https://blenda4d.com/) | 🪟 |
+| [FormCAD](https://formai.studio/formcad/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
@@ -307,6 +314,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Resonant](https://github.com/calesthio/Resonant) | 🪟 |
 | [SilverDAW](https://github.com/irarainey/silverdaw) | 🪟 |
 | [LibreTracks](https://libretracks.com/) | 🪟 · 🍎 · 🐧 |
+| [FormWav](https://formai.studio/formwav/) |  |
 
 ### New Audacity
 
@@ -342,6 +350,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Akira](https://github.com/akiraux/Akira) | 🐧 |
 | [Grida](https://grida.co/home) | 🌐 |
 | [OpenPencil](https://openpencil.dev/) | 🪟 · 🍎 · 🐧 · 🌐 |
+| [FormWeb](https://formai.studio/formweb/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
@@ -358,6 +367,7 @@ _No applications listed in this subsection._
 | [FilterJS](https://comigo.itch.io/filterjs) | 🪟 · 🐧 |
 | [NodeMangler](https://nodemangler.com/) | 🪟 · 🍎 · 🐧 |
 | [VFXTextureLab](https://github.com/MattyGWS/VFXTextureLab) | 🪟 |
+| [FormShot](https://formai.studio/formshot/) | 🪟 · 🍎 · 🐧 |
 
 ### Painter
 
@@ -368,6 +378,7 @@ _No applications listed in this subsection._
 | [ArmorPaint](https://www.3darchitettura.com/architectools/armorpaint-pbr-texturing/) | 🪟 · 🍎 · 🐧 |
 | [Material Maker](https://www.materialmaker.org) | 🪟 · 🍎 · 🐧 |
 | [MeshCoat](https://stuyk.itch.io/meshcoat) | 🪟 · 🍎 · 🐧 |
+| [FormSurface](https://formai.studio/formsurface/) | 🪟 · 🍎 · 🐧 |
 
 ### Stager
 
@@ -394,6 +405,7 @@ _No applications listed in this subsection._
 | [Paged.media](https://paged.media/) | 🌐 |
 | [Scribus](https://www.scribus.net/) | 🪟 · 🍎 · 🐧 |
 | [Laidout](https://laidout.org/) | 🐧 |
+| [FormDesign](https://formai.studio/formdesign/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
@@ -425,6 +437,7 @@ _No applications listed in this subsection._
 | [Calligra](https://calligra.org/) | 🐧 |
 | [OpenOffice](https://openoffice.apache.org/) | 🪟 · 🍎 · 🐧 |
 | [Cryptpad](https://cryptpad.org/) | 🌐 |
+| [FormPDF](https://formai.studio/formpdf/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
