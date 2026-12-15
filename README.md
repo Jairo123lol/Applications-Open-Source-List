@@ -286,9 +286,8 @@ This repository is a categorized directory of applications covering a wide range
 | [MakeHuman](https://sourceforge.net/projects/makehuman.mirror/) | 🪟 · 🍎 · 🐧 |
 | [MeshLab](https://www.meshlab.net/) | 🪟 · 🍎 · 🐧 |
 | [MeshySmith](https://www.meshysmith.com/) | 🪟 · 🍎 · 🐧 · 🌐 |
-| [Open3DStudio](https://github.com/FishWoWater/Open3DStudio) | 🪟 · 🍎 |
 | [Art of Illusion](https://artofillusion.github.io/) | 🪟 · 🍎 · 🐧 |
-| [SM-Enngine](https://github.com/MEDELBOU3/SM-Engine) | 🪟 |
+| [SM-Enngine](https://medelbou3.github.io/SM-Engine/SM-Engine-intro-website/index.html) | 🪟 |
 | [Dust3D](https://dust3d.org/) | 🪟 · 🍎 · 🐧 |
 | [Serpentine3D](https://chisomobanzi.github.io/Serpentine3D/) | 🪟 · 🍎 · 🐧 |
 | [FreeCAD](https://www.freecad.org/) | 🪟 · 🍎 · 🐧 |
