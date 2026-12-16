@@ -130,6 +130,9 @@ This repository is a categorized directory of applications covering a wide range
 | [PhotoSplise](https://photosplice.com/) | 🪟 · 🍎 · 🐧 |
 | [PeerBrush](https://peerbrush.com/) | 🪟 · 🍎 · 🐧 |
 | [FormVis](https://formai.studio/formvis/) | 🪟 · 🍎 · 🐧 |
+| [KookaPictura](https://kooka.studio/) | 🪟 · 🍎 · 🐧 |
+| [Rylia Canvas](https://rylia-canvas.vercel.app/) | 🌐 |
+| [NekoPhoto](https://github.com/vomitselfie/NekoPhoto) | 🪟 · 🐧 |
 
 ### RAW
 
@@ -247,6 +250,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [Rash](https://ruvnet.github.io/Rash/) | 🌐 |
 | [FormVFX](https://formai.tools/formvfx/) | 🪟 · 🍎 · 🐧 |
+| [Animora](https://itsrajverma.github.io/animora/) | 🌐 |
 
 ### Composting & Effects
 
