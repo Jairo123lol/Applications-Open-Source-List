@@ -43,7 +43,7 @@ This repository is a categorized directory of applications covering a wide range
 | 🎞️ [Animation](#animation) | 🎬 [Video Editor](#video-editor) |
 | ✨ [Motion Graphics](#motion-graphics) | 📦 [Media Encoder](#media-encoder) |
 | 🧊 [3D Modeling](#3d-modeling) | 🕺 [3D Character Animation](#3d-character-animation) |
-| 🎧 [Audition](#audition) | 🧭 [Experience Design](#experience-design) |
+| 🎧 [Audition](#audition) | 🧭 [UX/UI Design](#uxui-design) |
 | 🧪 [3D Graphics](#3d-graphics) | 📐 [DTP](#dtp) |
 | 💻 [Web Design Software](#web-design-software) | 📄 [Office Suite](#office-suite) |
 
@@ -346,7 +346,7 @@ This repository is a categorized directory of applications covering a wide range
 
 ---
 
-## Experience Design
+## UX/UI Design
 
 | Application | Platforms / Notes |
 |:--|:--|
