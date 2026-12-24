@@ -358,6 +358,8 @@ This repository is a categorized directory of applications covering a wide range
 | [Grida](https://grida.co/home) | 🌐 |
 | [OpenPencil](https://openpencil.dev/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [FormWeb](https://formai.studio/formweb/) | 🪟 · 🍎 · 🐧 |
+| [Kalka](https://kalka.design/es) | 🪟 · 🍎 · 🐧 · 🌐 |
+| [OnLook](https://www.onlook.com/) | 🪟 · 🍎 · 🐧 |
 
 ---
 
