@@ -251,6 +251,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Rash](https://ruvnet.github.io/Rash/) | 🌐 |
 | [FormVFX](https://formai.tools/formvfx/) | 🪟 · 🍎 · 🐧 |
 | [Animora](https://itsrajverma.github.io/animora/) | 🌐 |
+| [Nemo](https://github.com/mysteropodes/nemo-for-blender) | Blender AddOn |
 
 ### Composting & Effects
 
