@@ -39,7 +39,7 @@ This repository is a categorized directory of applications covering a wide range
 | Category | Category | Category |
 |:--|:--|:--|
 | 🎨 [Paint](#paint) | ✒️ [Vector Design](#vector-design) | 🦴 [Rigging 2D](#rigging-2d) |
-| 🟪 [Pixel Art](#pixel-art) | 📷 [Photography](#photography) |
+| 🟪 [Pixel Art](#pixel-art) | 📷 [Photography](#photography) | 📊 [Visual Board](#visual-board) |
 | 🎞️ [Animation](#animation) | 🎬 [Video Editor](#video-editor) |
 | ✨ [Motion Graphics](#motion-graphics) | 📦 [Media Encoder](#media-encoder) |
 | 🧊 [3D Modeling](#3d-modeling) | 🕺 [3D Character Animation](#3d-character-animation) |
@@ -135,6 +135,7 @@ This repository is a categorized directory of applications covering a wide range
 | [NekoPhoto](https://github.com/vomitselfie/NekoPhoto) | 🪟 · 🐧 |
 | [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
 | [Puter Photo Studio](https://ps.puter.com/) | 🌐 |
+| [OpenPhoto](https://openphoto.si/) | 🍎 |
 
 ### RAW
 
@@ -431,6 +432,16 @@ _No applications listed in this subsection._
 | [Phoenix](https://phcode.io/) | 🪟 · 🍎 · 🐧 |
 | [Zed](https://zed.dev/) | 🪟 · 🍎 · 🐧 |
 | [Lapce](https://lap.dev/lapce/) | 🪟 · 🍎 · 🐧 |
+
+---
+
+## Visual Board
+
+| Application | Platform / Notes |
+|:--|:--|
+| [ExcaliDraw](https://excalidraw.com/) | 🌐 |
+| [Drawio](https://www.drawio.com/) | 🪟 · 🍎 · 🐧 · 🌐 |
+| [DevivaDraw](https://draw.deviva.app/) | 🪟 · 🍎 · 🐧 · 🌐 |
 
 ---
 
