@@ -67,7 +67,6 @@ This repository is a categorized directory of applications covering a wide range
 | [Solstice](https://solstice.tidalboxstudio.com/) | 🪟 |
 | [Pira](https://pira-art.com/) | 🪟 · 🐧 |
 | [InkStudio](https://praisesora.github.io/inkstudio/) | 🪟 |
-| [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
 | [CapyCanvas](https://capycanvas.art/) | 🪟 · 🍎 · 🐧 · 🌐 |
 
 ---
@@ -133,6 +132,7 @@ This repository is a categorized directory of applications covering a wide range
 | [KookaPictura](https://kooka.studio/) | 🪟 · 🍎 · 🐧 |
 | [Rylia Canvas](https://rylia-canvas.vercel.app/) | 🌐 |
 | [NekoPhoto](https://github.com/vomitselfie/NekoPhoto) | 🪟 · 🐧 |
+| [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
 
 ### RAW
 
