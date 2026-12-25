@@ -255,6 +255,7 @@ This repository is a categorized directory of applications covering a wide range
 | [FormVFX](https://formai.tools/formvfx/) | 🪟 · 🍎 · 🐧 |
 | [Animora](https://itsrajverma.github.io/animora/) | 🌐 |
 | [Nemo](https://github.com/mysteropodes/nemo-for-blender) | Blender AddOn |
+| [Animejs Editor](https://animejs.com/editor) | 🪟 · 🍎 · 🐧 · 🌐 |
 
 ### Composting & Effects
 
