@@ -81,6 +81,7 @@ This repository is a categorized directory of applications covering a wide range
 | [sK1](https://github.com/sk1-project/sk1-wx) | 🪟 · 🍎 · 🐧 |
 | [TraceDraw](https://tracedraw.github.io/tracedraw/) | 🌐 |
 | [FormPath](https://formai.studio/formpath/) | 🪟 · 🍎 · 🐧 |
+| [Puter Vector Studio](https://ves.puter.com/) | 🌐 |
 
 ### Live Trace
 
@@ -126,13 +127,14 @@ This repository is a categorized directory of applications covering a wide range
 | [Schist](https://schist.app/) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [ItsPaint](https://itspaintmac.com/) | 🍎 |
 | [Pikado](https://pikado.koneb.me/) | 🌐 |
-| [PhotoSplise](https://photosplice.com/) | 🪟 · 🍎 · 🐧 |
+| [PhotoSplice](https://photosplice.com/) | 🪟 · 🍎 · 🐧 |
 | [PeerBrush](https://peerbrush.com/) | 🪟 · 🍎 · 🐧 |
 | [FormVis](https://formai.studio/formvis/) | 🪟 · 🍎 · 🐧 |
 | [KookaPictura](https://kooka.studio/) | 🪟 · 🍎 · 🐧 |
 | [Rylia Canvas](https://rylia-canvas.vercel.app/) | 🌐 |
 | [NekoPhoto](https://github.com/vomitselfie/NekoPhoto) | 🪟 · 🐧 |
 | [Hazor Studio](https://rincolabs.org/projects/hazor-studio/) | 🪟 · 🐧 |
+| [Puter Photo Studio](https://ps.puter.com/) | 🌐 |
 
 ### RAW
 
