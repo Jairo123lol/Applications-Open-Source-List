@@ -249,7 +249,7 @@ This repository is a categorized directory of applications covering a wide range
 | [Motionity](https://www.motionity.app/) | 🌐 |
 | [Premation](https://www.premation.com/?ref=producthunt) | 🪟 · 🍎 |
 | [Morphable](https://www.morphable.video/) | 🪟 · 🍎 · 🐧 |
-| [Beutl](https://beutl.beditor.net/#features-audio) | 🪟 · 🍎 · 🐧 |
+| [Beutl](https://beutl.beditor.net/es) | 🪟 · 🍎 · 🐧 |
 | [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 · 🌐 |
 | [Rash](https://ruvnet.github.io/Rash/) | 🌐 |
 | [FormVFX](https://formai.tools/formvfx/) | 🪟 · 🍎 · 🐧 |
