@@ -82,6 +82,7 @@ This repository is a categorized directory of applications covering a wide range
 | [TraceDraw](https://tracedraw.github.io/tracedraw/) | 🌐 |
 | [FormPath](https://formai.studio/formpath/) | 🪟 · 🍎 · 🐧 |
 | [Puter Vector Studio](https://ves.puter.com/) | 🌐 |
+| [Vecto](https://aydinyanik.github.io/vecto-website/) | 🪟 · 🐧 |
 
 ### Live Trace
 
@@ -263,7 +264,6 @@ This repository is a categorized directory of applications covering a wide range
 |:--|:--|
 | [Natron](https://natrongithub.github.io/) | 🪟 · 🍎 · 🐧 |
 | [Gaffer](https://www.gafferhq.org/) | 🪟 · 🍎 · 🐧 |
-| [Lumit](https://lumitlab.com) | 🪟 · 🍎 · 🐧 |
 | [Infinite](https://infinitedevices.org/) | 🪟 · 🍎 · 🐧 |
 | [Aphelion](https://www.aphelion-community.com/) | 🪟 |
 
