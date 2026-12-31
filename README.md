@@ -200,6 +200,8 @@ This repository is a categorized directory of applications covering a wide range
 | [Bone-2D](https://iamgatz.github.io/Bone-2D/) | 🌐 |
 | [OpenBone](https://openbone.io/) | 🪟 · 🍎 · 🐧 |
 | [Osteon2D](https://divyash93.github.io/Osteon2D/) | 🪟 |
+| [Ayatsuri2D](https://ayatsuri-2d.org/) | 🪟 · 🍎 · 🐧 |
+| [Randabones](https://randabones.netlify.app/) | 🌐 |
 
 ---
 
